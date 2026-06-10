@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claim Your Free e.l.f. Cosmetics Samples</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Inter',sans-serif;
+  background:#0d0d0d;
+  color:#f5f5f5;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  -webkit-font-smoothing:antialiased;
+}
+.wrapper{
+  width:100%;
+  max-width:430px;
+  padding:0 16px 40px;
+}
+
+/* Step badge */
+.step-badge{
+  text-align:center;
+  padding:14px 0 6px;
+}
+.step-badge span{
+  display:inline-block;
+  background:#1a1a1a;
+  border:1px solid #333;
+  border-radius:20px;
+  padding:6px 16px;
+  font-size:12px;
+  font-weight:600;
+  color:#b0b0b0;
+  letter-spacing:0.5px;
+  text-transform:uppercase;
+}
+
+/* Brand header */
+.brand-header{
+  text-align:center;
+  padding:20px 0 8px;
+}
+.brand-name{
+  font-size:32px;
+  font-weight:800;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color:#fff;
+}
+.brand-sub{
+  font-size:13px;
+  color:#999;
+  margin-top:4px;
+  font-weight:400;
+}
+
+/* Hero */
+.hero{
+  text-align:center;
+  padding:20px 0 16px;
+}
+.hero-tag{
+  display:inline-block;
+  background:linear-gradient(135deg,#e8a0bf,#c56b9e);
+  color:#fff;
+  font-size:11px;
+  font-weight:700;
+  padding:5px 14px;
+  border-radius:14px;
+  text-transform:uppercase;
+  letter-spacing:0.8px;
+  margin-bottom:14px;
+}
+.hero h1{
+  font-size:22px;
+  font-weight:700;
+  line-height:1.35;
+  color:#fff;
+  margin-bottom:10px;
+}
+.hero p{
+  font-size:14px;
+  color:#aaa;
+  line-height:1.5;
+}
+
+/* Social proof */
+.social-proof{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  padding:10px 0 20px;
+}
+.stars{
+  color:#e8a0bf;
+  font-size:14px;
+  letter-spacing:1px;
+}
+.proof-text{
+  font-size:12px;
+  color:#888;
+  font-weight:500;
+}
+
+/* Steps */
+.steps-container{
+  background:#141414;
+  border:1px solid #222;
+  border-radius:14px;
+  padding:20px 18px;
+  margin-bottom:20px;
+}
+.steps-title{
+  font-size:13px;
+  font-weight:700;
+  color:#999;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  margin-bottom:16px;
+  text-align:center;
+}
+.step{
+  display:flex;
+  align-items:flex-start;
+  gap:14px;
+  padding:12px 0;
+}
+.step+.step{
+  border-top:1px solid #1e1e1e;
+}
+.step-num{
+  flex-shrink:0;
+  width:30px;
+  height:30px;
+  background:linear-gradient(135deg,#e8a0bf,#c56b9e);
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:14px;
+  font-weight:700;
+  color:#fff;
+}
+.step-text{
+  font-size:14px;
+  color:#ddd;
+  line-height:1.45;
+  padding-top:4px;
+}
+.step-text strong{
+  color:#fff;
+}
+
+/* CTA */
+.cta-section{
+  text-align:center;
+  padding:6px 0 24px;
+}
+.cta-btn{
+  display:block;
+  width:100%;
+  padding:16px 20px;
+  background:linear-gradient(135deg,#e8a0bf,#c56b9e);
+  color:#fff;
+  font-size:17px;
+  font-weight:700;
+  text-decoration:none;
+  border-radius:12px;
+  text-align:center;
+  letter-spacing:0.3px;
+  transition:opacity 0.2s;
+}
+.cta-btn:hover{
+  opacity:0.9;
+}
+.cta-note{
+  font-size:11px;
+  color:#666;
+  margin-top:10px;
+}
+
+/* Trust row */
+.trust-row{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:0 0 28px;
+}
+.trust-item{
+  text-align:center;
+}
+.trust-icon{
+  font-size:20px;
+  margin-bottom:4px;
+}
+.trust-label{
+  font-size:10px;
+  color:#777;
+  text-transform:uppercase;
+  letter-spacing:0.5px;
+  font-weight:600;
+}
+
+/* FAQ */
+.faq-section{
+  padding:20px 0 0;
+  border-top:1px solid #1e1e1e;
+}
+.faq-heading{
+  font-size:15px;
+  font-weight:700;
+  color:#fff;
+  text-align:center;
+  margin-bottom:16px;
+}
+.faq-item{
+  padding:14px 0;
+  border-bottom:1px solid #1a1a1a;
+}
+.faq-q{
+  font-size:13px;
+  font-weight:600;
+  color:#ddd;
+  margin-bottom:6px;
+}
+.faq-a{
+  font-size:12.5px;
+  color:#888;
+  line-height:1.5;
+}
+
+/* Bottom CTA */
+.bottom-cta{
+  text-align:center;
+  padding:28px 0 10px;
+}
+
+/* Footer */
+.footer{
+  text-align:center;
+  padding:24px 0 10px;
+  border-top:1px solid #1a1a1a;
+}
+.footer p{
+  font-size:10px;
+  color:#555;
+  line-height:1.6;
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+  <!-- Step 2 of 2 badge -->
+  <div class="step-badge">
+    <span>Step 2 of 2 - Almost There</span>
+  </div>
+
+  <!-- Brand -->
+  <div class="brand-header">
+    <div class="brand-name">e.l.f.</div>
+    <div class="brand-sub">Cosmetics Samples Program</div>
+  </div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-tag">Limited Availability</div>
+    <h1>Get Up To $500 Towards Free e.l.f. Cosmetics Products</h1>
+    <p>Answer a few quick questions and complete your registration to qualify for your e.l.f. reward.</p>
+  </div>
+
+  <!-- Social proof -->
+  <div class="social-proof">
+    <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+    <span class="proof-text">1,800+ people signed up this month</span>
+  </div>
+
+  <!-- Steps -->
+  <div class="steps-container">
+    <div class="steps-title">How It Works</div>
+
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-text"><strong>Tap "Claim My Samples"</strong> below to get started</div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-text"><strong>Answer 3 quick questions</strong> about your beauty preferences</div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-text"><strong>Complete 3 to 5 free deals</strong> from partner brands to unlock your reward</div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-text"><strong>Get up to $500 towards e.l.f. products</strong> sent directly to you</div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-section">
+    <a href="https://linkthem.net/aff_c?offer_id=4402&aff_id=23543&source=efe" class="cta-btn">Claim My Samples</a>
+    <div class="cta-note">Free to sign up. Starts with 3 quick questions.</div>
+  </div>
+
+  <!-- Trust row -->
+  <div class="trust-row">
+    <div class="trust-item">
+      <div class="trust-icon">&#128274;</div>
+      <div class="trust-label">Secure</div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">&#128230;</div>
+      <div class="trust-label">Free Shipping</div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">&#9989;</div>
+      <div class="trust-label">Verified</div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq-section">
+    <div class="faq-heading">Common Questions</div>
+
+    <div class="faq-item">
+      <div class="faq-q">Is this actually free?</div>
+      <div class="faq-a">Yes. There is no cost to sign up. You answer a few quick questions and complete 3 to 5 free deals from partner brands to qualify for your e.l.f. reward.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">How long does it take?</div>
+      <div class="faq-a">The questions take under a minute. After that you complete 3 to 5 quick deals from partner brands. Most people finish everything in a few minutes.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">What do I get?</div>
+      <div class="faq-a">You can receive up to $500 towards e.l.f. Cosmetics products including makeup, skincare, and other items from their current lineup.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">Do I need to be a certain age?</div>
+      <div class="faq-a">You must be 18 or older and located in the US, Canada, UK, or Australia to participate.</div>
+    </div>
+  </div>
+
+  <!-- Bottom CTA -->
+  <div class="bottom-cta">
+    <a href="https://linkthem.net/aff_c?offer_id=4402&aff_id=23543&source=efe" class="cta-btn">Claim My Samples</a>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>This site is not affiliated with, endorsed by, or sponsored by e.l.f. Cosmetics. Trade names or rights associated with all brands on this site are the property of their respective owners and are not affiliated with this promotion. You must complete the Purchase and Program Requirements in order to earn your $500 reward. Must be 18+. Terms and conditions apply.</p>
+  </div>
+
+</div>
+</body>
+</html>
